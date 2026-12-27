@@ -26,6 +26,7 @@ The OpenAI SDKs default to `https://api.openai.com/v1`. Override the base URL + 
 | **Cerebras** | `https://api.cerebras.ai/v1` | `CEREBRAS_API_KEY` | |
 | **Mistral** | `https://api.mistral.ai/v1` | `MISTRAL_API_KEY` | *Partly* compatible — chat/tools work; some params differ. Mistral also ships its own SDK. Verify per feature. |
 | **z.ai / Zhipu GLM** | `https://api.z.ai/api/paas/v4` (intl) / `https://open.bigmodel.cn/api/paas/v4` (CN) | `ZAI_API_KEY` / `ZHIPUAI_API_KEY` | GLM models. **Verify the exact path in current z.ai docs** — the paas path has changed across versions; some tool schemas (chrome/computer-use MCP) are rejected. |
+| **[Vooqi API](https://vooqi.xyz/)** | `https://vooqi.xyz/v1` | `VOOQI_API_KEY` | [Docs](https://vooqi.xyz/docs/guide.md). Group-scoped key; use an exact model ID visible to that key. Documentation only; not runtime-tested. |
 
 > Base URLs and paths drift. When one fails, WebFetch the provider's "OpenAI compatibility" doc (see `live-sources.md`) and confirm the exact path and model ids.
 
